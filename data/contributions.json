@@ -1,8 +1,8 @@
 {
  "usuario": "Blancarte-7655",
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "stats": {
-  "total": 518,
+  "total": 519,
   "racha_actual": 2,
   "racha_larga": 52,
   "mejor_dia": "11 oct (54)"
@@ -1846,7 +1846,12 @@
   {
    "fecha": "2026-12-16",
    "nivel": 1,
-   "cuenta": 1
+   "cuenta": 2
+  },
+  {
+   "fecha": "2026-12-17",
+   "nivel": 0,
+   "cuenta": 0
   }
  ]
 }
